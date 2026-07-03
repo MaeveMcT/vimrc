@@ -12,6 +12,11 @@ vim.cmd.colorscheme("catppuccin") -- catppuccin-latte, catppuccin-frappe, catppu
 vim.opt.compatible = false
 vim.opt.path:append("**")
 
+-- Yank current filepath into clipboard
+vim.keymap.set('n', '<leader>ycf', function()
+    vim.fn.setreg('+', vim.fn.expand('%:p'))
+end)
+
 -- Make j and k move to the next row, not file line
 vim.keymap.set('n', 'j', 'gj')
 vim.keymap.set('n', 'k', 'gk')
