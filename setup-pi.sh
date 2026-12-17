@@ -7,8 +7,9 @@ agent_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
 settings="$agent_dir/settings.json"
 
 umask 077
-mkdir -p "$agent_dir/themes"
+mkdir -p "$agent_dir/themes" "$agent_dir/extensions"
 cp "$source_dir/themes/lilac-crab.json" "$agent_dir/themes/lilac-crab.json"
+cp "$source_dir/extensions/lilac-crab-header.ts" "$agent_dir/extensions/lilac-crab-header.ts"
 
 instructions="$agent_dir/AGENTS.md"
 if [ ! -e "$instructions" ] && [ ! -L "$instructions" ]; then

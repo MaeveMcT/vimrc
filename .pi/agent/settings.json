@@ -8,5 +8,6 @@
   ],
   "fullscreenCopyOnSelect": true,
   "fullscreenWheelScrollLines": 3,
-  "theme": "lilac-crab"
+  "theme": "lilac-crab",
+  "quietStartup": "header"
 }

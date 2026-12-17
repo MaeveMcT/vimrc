@@ -5,3 +5,6 @@ nvim/init.vim
 !/.pi/agent/AGENTS.md
 !/.pi/agent/settings.json
 !/.pi/agent/themes/
+!/.pi/agent/extensions/
+/.pi/agent/extensions/*
+!/.pi/agent/extensions/lilac-crab-header.ts
