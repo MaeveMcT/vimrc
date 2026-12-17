@@ -3,10 +3,19 @@ vim.g.mapleader = " "
 
 require("config.lazy")
 
+-- nvim-tree recommends we disable netrw as soon as possible in init
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
 vim.cmd.colorscheme("catppuccin") -- catppuccin-latte, catppuccin-frappe, catppuccin-macchiato, catppuccin-mocha
 
 vim.opt.compatible = false
 vim.opt.path:append("**")
+
+-- Yank current filepath into clipboard
+vim.keymap.set('n', '<leader>ycf', function()
+    vim.fn.setreg('+', vim.fn.expand('%:p'))
+end)
 
 -- Make j and k move to the next row, not file line
 vim.keymap.set('n', 'j', 'gj')
@@ -76,10 +85,6 @@ vim.cmd('filetype off')
 -- vim.opt.rtp:prepend("~/.vim/bundle/Vundle.vim")
 
 vim.cmd('filetype plugin indent on')
-
--- NERDTree
-vim.g.NERDTreeWinPos = 'right'
-vim.keymap.set('n', '<F5>', ':NERDTreeToggle<CR>')
 
 -- FZF
 vim.env.FZF_DEFAULT_COMMAND = 'rg --files --hidden'
