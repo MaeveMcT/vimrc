@@ -1,0 +1,35 @@
+{
+  "Profiles": [
+    {
+      "Name": "Lilac Crab",
+      "Guid": "BA71D8A9-877B-49B3-BF5F-55BF51E39477",
+      "Dynamic Profile Parent Name": "Soft Lilac",
+      "Background Color": {"Red Component":0.086275,"Green Component":0.078431,"Blue Component":0.109804,"Alpha Component":1,"Color Space":"sRGB"},
+      "Foreground Color": {"Red Component":0.917647,"Green Component":0.898039,"Blue Component":0.929412,"Alpha Component":1,"Color Space":"sRGB"},
+      "Bold Color": {"Red Component":0.882353,"Green Component":0.8,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Link Color": {"Red Component":0.776471,"Green Component":0.905882,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Cursor Color": {"Red Component":0.960784,"Green Component":0.721569,"Blue Component":0.796078,"Alpha Component":1,"Color Space":"sRGB"},
+      "Cursor Text Color": {"Red Component":0.086275,"Green Component":0.078431,"Blue Component":0.109804,"Alpha Component":1,"Color Space":"sRGB"},
+      "Selection Color": {"Red Component":0.231373,"Green Component":0.188235,"Blue Component":0.278431,"Alpha Component":1,"Color Space":"sRGB"},
+      "Selected Text Color": {"Red Component":0.917647,"Green Component":0.898039,"Blue Component":0.929412,"Alpha Component":1,"Color Space":"sRGB"},
+      "Badge Color": {"Red Component":0.882353,"Green Component":0.8,"Blue Component":1,"Alpha Component":0.35,"Color Space":"sRGB"},
+      "Cursor Guide Color": {"Red Component":0.882353,"Green Component":0.8,"Blue Component":1,"Alpha Component":0.07,"Color Space":"sRGB"},
+      "Ansi 0 Color": {"Red Component":0.384314,"Green Component":0.337255,"Blue Component":0.431373,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 1 Color": {"Red Component":0.960784,"Green Component":0.721569,"Blue Component":0.796078,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 2 Color": {"Red Component":0.72549,"Green Component":0.901961,"Blue Component":0.784314,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 3 Color": {"Red Component":0.941176,"Green Component":0.843137,"Blue Component":0.698039,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 4 Color": {"Red Component":0.776471,"Green Component":0.905882,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 5 Color": {"Red Component":0.882353,"Green Component":0.8,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 6 Color": {"Red Component":0.690196,"Green Component":0.843137,"Blue Component":0.807843,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 7 Color": {"Red Component":0.917647,"Green Component":0.898039,"Blue Component":0.929412,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 8 Color": {"Red Component":0.627451,"Green Component":0.588235,"Blue Component":0.670588,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 9 Color": {"Red Component":1,"Green Component":0.796078,"Blue Component":0.85098,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 10 Color": {"Red Component":0.796078,"Green Component":0.94902,"Blue Component":0.839216,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 11 Color": {"Red Component":0.984314,"Green Component":0.901961,"Blue Component":0.784314,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 12 Color": {"Red Component":0.85098,"Green Component":0.941176,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 13 Color": {"Red Component":0.933333,"Green Component":0.87451,"Blue Component":1,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 14 Color": {"Red Component":0.792157,"Green Component":0.941176,"Blue Component":0.905882,"Alpha Component":1,"Color Space":"sRGB"},
+      "Ansi 15 Color": {"Red Component":0.976471,"Green Component":0.952941,"Blue Component":0.980392,"Alpha Component":1,"Color Space":"sRGB"}
+    }
+  ]
+}
