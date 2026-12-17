@@ -74,9 +74,10 @@ vim.cmd('cnoremap w!! w !sudo tee % >/dev/null')
 -- Remove search highlights
 vim.keymap.set('n', '<leader><CR>', ':noh<CR>', { silent = true })
 
--- remap ii to exit modes
+-- remap ii/jk to exit insert and terminal modes
 vim.keymap.set('i', 'ii', '<Esc>')
 vim.keymap.set('i', 'jk', '<Esc>')
+vim.keymap.set('t', 'jk', [[<C-\><C-n>]])
 
 vim.cmd('filetype off')
 
