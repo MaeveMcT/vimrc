@@ -1,0 +1,12 @@
+{
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-sol",
+  "defaultThinkingLevel": "medium",
+  "enabledModels": [
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.3-astra"
+  ],
+  "fullscreenCopyOnSelect": true,
+  "fullscreenWheelScrollLines": 3,
+  "theme": "lilac-crab"
+}
